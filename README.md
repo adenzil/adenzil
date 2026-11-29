@@ -2,7 +2,7 @@
 
 I’m a senior software engineer in Berlin working across web, mobile, and applied AI. My recent projects include an offline translation extension and a support tool that checks answers against source documents.
 
-[Portfolio](https://alistercabral.com/) · [All repositories](https://github.com/adenzil?tab=repositories)
+[Portfolio](https://alistercabral.com/)
 
 ## Recent work
 
