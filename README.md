@@ -4,7 +4,7 @@ I’m a senior software engineer in Berlin working across web, mobile, and appli
 
 [Portfolio](https://alistercabral.com/) · [All repositories](https://github.com/adenzil?tab=repositories)
 
-## Selected projects
+## Recent work
 
 ### [Textbrücke](https://github.com/adenzil/Text-Brucke)
 
